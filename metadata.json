@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Ozempic Sales Training Module",
+  "description": "An interactive mobile-style training application for sales representatives on Ozempic for obesity, featuring AI-generated video questions and voice recording answers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
